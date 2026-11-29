@@ -14,6 +14,7 @@ app.get('/', (req, res) => {
 }); 
 // === AREA PENDAFTARAN RUTE MODUL TIM === 
 // (Rute modul buku dan anggota akan ditambahkan di bawah baris ini) 
+// Pendaftaran route buku
 const bukuRoutes = require('./routes/bukuRoutes');
 app.use('/api/buku', bukuRoutes);
 
