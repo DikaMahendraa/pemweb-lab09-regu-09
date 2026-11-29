@@ -6,6 +6,7 @@ const PORT = process.env.PORT || 3000;
 app.use(express.json()); 
 // Rute Beranda Utama 
 app.get('/', (req, res) => { 
+    throw new Error('Simulasi bug untuk pengujian');
     res.json({ 
         aplikasi: process.env.APP_NAME || 'Portal Katalog TI', 
         status: 'Server Aktif', 
