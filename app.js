@@ -13,6 +13,7 @@ app.get('/', (req, res) => {
     }); 
 }); 
 // === AREA PENDAFTARAN RUTE MODUL TIM === 
+// Pendaftaran Modul Anggota Dari Tim
 // (Pendaftaran Rute Modul Anggota) 
 const anggotaRoutes = require('./routes/anggotaRoutes');
 app.use('/api/anggota', anggotaRoutes);
@@ -22,4 +23,4 @@ app.use('/api/buku', bukuRoutes);
 
 app.listen(PORT, () => { 
     console.log(`Server berjalan pada http://localhost:${PORT}`); 
-}); 
+});
